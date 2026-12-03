@@ -2,7 +2,7 @@
 
 By contributing you agree to follow the [code of conduct](CODE_OF_CONDUCT.md).
 
-Thank you for sharing one. A figure here is a real, working object that explains an idea, made with the [Anatomy](https://github.com/shuangquanH/private-skill-sdk) skill in Claude Code, OpenCode, Codex or Antigravity.
+Thank you for sharing one. A figure here is a real, working object that explains an idea, made with the [Anatomy](https://github.com/shuangquanH/iso-figure-forge-gallery) skill in Claude Code, OpenCode, Codex or Antigravity.
 
 ## What can be published
 
@@ -13,7 +13,7 @@ Thank you for sharing one. A figure here is a real, working object that explains
 
 ## Steps
 
-1. **Clone** this repository (`gh repo clone shuangquanH/private-skill-sdk -- --single-branch`, which leaves out the previews branch and its images). You don't need to fork it yourself: `--submit` makes a fork for you if you need one. No terminal? Use the [Submit a figure](https://github.com/shuangquanH/private-skill-sdk/issues/new?template=submit-figure.yml) form with a Gist instead.
+1. **Clone** this repository (`gh repo clone shuangquanH/iso-figure-forge-gallery -- --single-branch`, which leaves out the previews branch and its images). You don't need to fork it yourself: `--submit` makes a fork for you if you need one. No terminal? Use the [Submit a figure](https://github.com/shuangquanH/iso-figure-forge-gallery/issues/new?template=submit-figure.yml) form with a Gist instead.
 2. **Build your figure** with the skill and check it looks right.
 3. **Publish it into your clone.** Ask your agent ("publish this figure to the Anatomy community gallery"), or run:
 

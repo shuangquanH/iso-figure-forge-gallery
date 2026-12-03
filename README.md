@@ -1,25 +1,25 @@
-> **About this repository**: `shuangquanH/private-skill-sdk` now hosts two things — private skill SDK dependencies and the figure gallery (migrated 2026-12-03 from `wheresryan22/anatomy-community` under MIT license, with original copyright and contributor attribution preserved). Gallery publishing via `publish.mjs` targets this repository.
+> **About this repository**: This repository hosts the figure gallery only. It was migrated 2026-12-03 from `wheresryan22/anatomy-community` under the MIT license, with original copyright and contributor attribution preserved. Figure publishing via `publish.mjs` targets this repository. Skill SDK dependencies are hosted separately in `shuangquanH/private-skill-sdk`.
 
 <h1 align="center">Figure gallery</h1>
 
-<p align="center"><b>Figures the community made with <a href="https://github.com/shuangquanH/private-skill-sdk">Anatomy</a>.</b><br>Each one explains an idea as a real, working object.</p>
+<p align="center"><b>Figures the community made with <a href="https://github.com/shuangquanH/iso-figure-forge-gallery">Anatomy</a>.</b><br>Each one explains an idea as a real, working object.</p>
 
 <p align="center">
-  <a href="https://github.com/shuangquanH/private-skill-sdk/tree/previews"><img src="https://github.com/shuangquanH/private-skill-sdk/raw/previews/latest/1.webp" width="32%" alt="Newest figure"></a>
-  <a href="https://github.com/shuangquanH/private-skill-sdk/tree/previews"><img src="https://github.com/shuangquanH/private-skill-sdk/raw/previews/latest/2.webp" width="32%" alt="Second newest figure"></a>
-  <a href="https://github.com/shuangquanH/private-skill-sdk/tree/previews"><img src="https://github.com/shuangquanH/private-skill-sdk/raw/previews/latest/3.webp" width="32%" alt="Third newest figure"></a>
-  <a href="https://github.com/shuangquanH/private-skill-sdk/tree/previews"><img src="https://github.com/shuangquanH/private-skill-sdk/raw/previews/latest/4.webp" width="32%" alt="Fourth newest figure"></a>
-  <a href="https://github.com/shuangquanH/private-skill-sdk/tree/previews"><img src="https://github.com/shuangquanH/private-skill-sdk/raw/previews/latest/5.webp" width="32%" alt="Fifth newest figure"></a>
-  <a href="https://github.com/shuangquanH/private-skill-sdk/tree/previews"><img src="https://github.com/shuangquanH/private-skill-sdk/raw/previews/latest/6.webp" width="32%" alt="Sixth newest figure"></a>
+  <a href="https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews"><img src="https://github.com/shuangquanH/iso-figure-forge-gallery/raw/previews/latest/1.webp" width="32%" alt="Newest figure"></a>
+  <a href="https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews"><img src="https://github.com/shuangquanH/iso-figure-forge-gallery/raw/previews/latest/2.webp" width="32%" alt="Second newest figure"></a>
+  <a href="https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews"><img src="https://github.com/shuangquanH/iso-figure-forge-gallery/raw/previews/latest/3.webp" width="32%" alt="Third newest figure"></a>
+  <a href="https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews"><img src="https://github.com/shuangquanH/iso-figure-forge-gallery/raw/previews/latest/4.webp" width="32%" alt="Fourth newest figure"></a>
+  <a href="https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews"><img src="https://github.com/shuangquanH/iso-figure-forge-gallery/raw/previews/latest/5.webp" width="32%" alt="Fifth newest figure"></a>
+  <a href="https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews"><img src="https://github.com/shuangquanH/iso-figure-forge-gallery/raw/previews/latest/6.webp" width="32%" alt="Sixth newest figure"></a>
 </p>
 
-<p align="center"><b><a href="https://github.com/shuangquanH/private-skill-sdk/tree/previews">Browse every figure →</a></b><br>newest first, all of them page by page, by author and by kind</p>
+<p align="center"><b><a href="https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews">Browse every figure →</a></b><br>newest first, all of them page by page, by author and by kind</p>
 
 ## What this is
 
 A shared collection of figures made with the Anatomy skill, in any theme and colours. Each figure is stored as its **source**: the `build.mjs` the skill wrote, plus a `figure.json` that says who made it, with what prompt and with which skill version. There are no built pages or images in `main`.
 
-Because every Anatomy figure rebuilds byte for byte from its source, CI rebuilds each one on every check, in a locked sandbox, and makes the pages and the preview image itself. The previews live on the [`previews`](https://github.com/shuangquanH/private-skill-sdk/tree/previews) branch, which CI rewrites after every merge. Next to each preview, CI also makes a **card**: the light page photographed again with its frame, corner text, legend and controls hidden, the drawing fitted to the same 1600×1200 frame on one ground, so every figure sits at the same size in a gallery. The light page itself is kept too, under `live/`, so a site can let people play with the figure in a sandboxed frame. For sites that show the collection, that branch also has a small `index.json` (counts, kinds, popular tags), `feed/page-N.json` (48 figures a page, newest first), `feed/search.json` (every figure, short form) and `feed/figures/<author>/<id>.json` (one figure in full), so no file grows past a couple of megabytes however many figures there are. `BUILT_FROM` records the last `main` commit it was built from, so each run builds everything merged since, and a full rebuild runs in batches of 30 that start each other.
+Because every Anatomy figure rebuilds byte for byte from its source, CI rebuilds each one on every check, in a locked sandbox, and makes the pages and the preview image itself. The previews live on the [`previews`](https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews) branch, which CI rewrites after every merge. Next to each preview, CI also makes a **card**: the light page photographed again with its frame, corner text, legend and controls hidden, the drawing fitted to the same 1600×1200 frame on one ground, so every figure sits at the same size in a gallery. The light page itself is kept too, under `live/`, so a site can let people play with the figure in a sandboxed frame. For sites that show the collection, that branch also has a small `index.json` (counts, kinds, popular tags), `feed/page-N.json` (48 figures a page, newest first), `feed/search.json` (every figure, short form) and `feed/figures/<author>/<id>.json` (one figure in full), so no file grows past a couple of megabytes however many figures there are. `BUILT_FROM` records the last `main` commit it was built from, so each run builds everything merged since, and a full rebuild runs in batches of 30 that start each other.
 
 ```
 figures/<author>/<id>/
@@ -34,13 +34,13 @@ There are two ways. Neither needs you to fork or use git by hand.
 
 ### With your agent (Claude Code, OpenCode, Codex or Antigravity)
 
-**You need** the [Anatomy skill](https://github.com/shuangquanH/private-skill-sdk) in a version with `scripts/publish.mjs`, and the [GitHub CLI](https://cli.github.com/) signed in (`gh auth login`). [Docker](https://www.docker.com/) is optional, for running the same locked checks before you send.
+**You need** the [Anatomy skill](https://github.com/shuangquanH/iso-figure-forge-gallery) in a version with `scripts/publish.mjs`, and the [GitHub CLI](https://cli.github.com/) signed in (`gh auth login`). [Docker](https://www.docker.com/) is optional, for running the same locked checks before you send.
 
 1. **Make your figure** with Anatomy, as usual: `/anatomy explain how a token bucket rate limiter works, interactive`. The gallery takes **plain HTML** figures (a `build.mjs` that writes standalone pages), in any theme and colours.
 2. **Ask your agent:** *"publish this figure to the Anatomy community gallery"*. It asks for a title, a short id and your GitHub name, then shows exactly what it will send.
 3. **Say yes.** It opens the pull request for you and gives you the link. If you don't have push access, it makes a fork for you first.
 
-Or run the same thing yourself, from a clone of this repository (`gh repo clone shuangquanH/private-skill-sdk -- --single-branch`, which leaves out the previews branch and its images):
+Or run the same thing yourself, from a clone of this repository (`gh repo clone shuangquanH/iso-figure-forge-gallery -- --single-branch`, which leaves out the previews branch and its images):
 
 ```sh
 node <anatomy skill folder>/scripts/publish.mjs <your figure folder> --into . \
@@ -60,12 +60,12 @@ node scripts/validate.mjs figures/<your-github-name>/token-bucket-bench
 ### Without a terminal: the form
 
 1. Put your figure's source files in a [GitHub Gist](https://gist.github.com/) under your own account: `build.mjs`, plus any file it reads (`live.js`, a `.css`, …). Leave out the built `.html` pages.
-2. Open a [**Submit a figure**](https://github.com/shuangquanH/private-skill-sdk/issues/new?template=submit-figure.yml) issue, and fill in the Gist link, an id, a title and the prompt.
+2. Open a [**Submit a figure**](https://github.com/shuangquanH/iso-figure-forge-gallery/issues/new?template=submit-figure.yml) issue, and fill in the Gist link, an id, a title and the prompt.
 3. A bot puts the files in the right folder, opens the pull request for you and links it in a comment. If something's missing, it says what; edit the issue to try again.
 
 ### Then
 
-The checks run on the pull request (next section). When they finish, a comment shows the preview CI made of your figure. A maintainer reviews and merges, and your figure appears on the [`previews`](https://github.com/shuangquanH/private-skill-sdk/tree/previews) branch and, while it is among the six newest, at the top of this page.
+The checks run on the pull request (next section). When they finish, a comment shows the preview CI made of your figure. A maintainer reviews and merges, and your figure appears on the [`previews`](https://github.com/shuangquanH/iso-figure-forge-gallery/tree/previews) branch and, while it is among the six newest, at the top of this page.
 
 ## What happens to your pull request
 
@@ -107,7 +107,7 @@ Your own work, in your own folder, under MIT or CC-BY-4.0. A real object built f
 
 ## Reporting and takedowns
 
-- A figure that's copied, unsafe, abusive or broken: [Report a figure](https://github.com/shuangquanH/private-skill-sdk/issues/new?template=report-figure.yml).
+- A figure that's copied, unsafe, abusive or broken: [Report a figure](https://github.com/shuangquanH/iso-figure-forge-gallery/issues/new?template=report-figure.yml).
 - A security problem in the checks: privately, as [SECURITY.md](SECURITY.md) explains.
 - Everyone here follows the [code of conduct](CODE_OF_CONDUCT.md).
 
@@ -121,7 +121,7 @@ To take a figure down, a maintainer deletes its folder in a pull request. After 
 - Turn on private vulnerability reporting (Settings → Code security), which SECURITY.md relies on, and create a `report` label for the report form.
 - Optional: secrets `SITE_REVALIDATE_URL` (the site's `/api/revalidate`, e.g. `https://skills.wheresryan.sh/anatomy/api/revalidate`) and `SITE_REVALIDATE_SECRET` (the site's `REVALIDATE_SECRET`), so the gallery refreshes a minute after each merge instead of within five.
 - Optional: a secret `ANATOMY_GIST_TOKEN` (a token with no scopes is enough) lifts the 60-an-hour limit on reading gists for the submit form.
-- The form needs a `submission` label: `gh label create submission -R shuangquanH/private-skill-sdk --color 0E8A16 --description "Figure submitted through the form"`.
+- The form needs a `submission` label: `gh label create submission -R shuangquanH/iso-figure-forge-gallery --color 0E8A16 --description "Figure submitted through the form"`.
 - The **Previews** workflow can be run by hand (Actions → Previews → Run workflow) to rebuild every preview.
 
 ## License

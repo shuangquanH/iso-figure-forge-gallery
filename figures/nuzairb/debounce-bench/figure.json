@@ -2,7 +2,7 @@
   "id": "debounce-bench",
   "title": "Debounce bench",
   "author": "Nuzairb",
-  "prompt": "https://github.com/shuangquanH/private-skill-sdk setup this skill and build something unqiure with it that I can share it on X",
+  "prompt": "https://github.com/shuangquanH/iso-figure-forge-gallery setup this skill and build something unqiure with it that I can share it on X",
   "kind": "SVG",
   "agent": "Claude Code",
   "model": "Claude Opus 5.5",
